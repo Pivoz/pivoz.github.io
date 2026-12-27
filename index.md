@@ -3,7 +3,7 @@
 [![Linkedin](https://i.stack.imgur.com/gVE0j.png)](https://www.linkedin.com/in/davide-piva-2b7845147/) &nbsp;
 [![GitHub](https://i.stack.imgur.com/tskMh.png)](https://github.com/Pivoz)
 
-I am a __Security Senior Consultant__ of the __Security Intelligence & Blue Team__ at __BIP CyberSec__, currently __responsible of the Cyber Threat Intelligence services & CTI Platform "Quantum Stark" development__. 
+I am a __Security Senior Consultant__ of the Security Intelligence & Blue Team at BIP CyberSec, currently __responsible of the Cyber Threat Intelligence services & CTI Platform "Quantum Stark" development__. 
 
 My main interests lie within __network and system security__ together with __machine learning and artificial intelligence__. 
 
