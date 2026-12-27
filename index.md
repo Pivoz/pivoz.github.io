@@ -3,7 +3,7 @@
 [![Linkedin](https://i.stack.imgur.com/gVE0j.png)](https://www.linkedin.com/in/davide-piva-2b7845147/) &nbsp;
 [![GitHub](https://i.stack.imgur.com/tskMh.png)](https://github.com/Pivoz)
 
-I am a __Security Senior Consultant__ of the __Security Intelligence & Blue Team__ at __Bip CyberSec__, currently __responsible of the Cyber Threat Intelligence services__. 
+I am a __Security Senior Consultant__ of the __Security Intelligence & Blue Team__ at __BIP CyberSec__, currently __responsible of the Cyber Threat Intelligence services & CTI Platform "Quantum Stark" development__. 
 
 My main interests lie within __network and system security__ together with __machine learning and artificial intelligence__. 
 
@@ -35,7 +35,9 @@ ___Mark__: 96 out of 100_
 ## Professional experiences
 - __BIP Business Integration Partners S.p.A. - CyberSec__<br/>
 ___Cyber Security Consultant__ held in Piazza San Babila 5, Milano (MI) | 10<sup>th</sup> March 2022 - now_<br/>
-_Cyber Defence Security Intelligence & Blue Team_
+_Cyber Defense - Security Intelligence & Blue Team_
+
+Currently responsible of Cyber Threat Intelligence <a href="https://www.bipcybersec.com/en/services/security-intelligence-blue-team/" target="_blank">services</a> and BIP CyberSec's CTI platform __<a href="https://www.bipcybersec.com/en/quantum-stark-platform/" target="_blank">Quantum Stark</a>__ development.
 
   | Role  | Period |
   | ------------- | ------------- |
@@ -45,7 +47,7 @@ _Cyber Defence Security Intelligence & Blue Team_
 
 - __GiGroup S.p.A. (assigned @ BIP Business Integration Partners S.p.A. - CyberSec)__<br/>
 ___Cyber Security Analyst__ held in Piazza San Babila 5, Milano (MI) | 10<sup>th</sup> January 2022 - 9<sup>th</sup> March 2022_<br/>
-_Cyber Defence Security Intelligence & Blue Team_
+_Cyber Defense - Security Intelligence & Blue Team_
 
 - __HWG S.R.L.__<br/>
 ___Thesis partnership__ held in via Enrico Fermi 15/E, Verona (VR) | October 2021 - March 2022_<br/>
@@ -64,6 +66,11 @@ ___Stage__ held in via Cavour 11, Mantova | June 2015_<br/>
 _Development of e-commerce websites_
 
 ## Certifications
+- __CrowdStrike Certified Falcon Hunter - CCFH__ _(awaiting certificate)_<br/>
+Achieved on: 30<sup>th</sup> January 2023<br/>
+Renewed on: 15<sup>th</sup> December 2026<br/>
+Valid until: 15<sup>th</sup> December 2029<br/>
+
 - __<a href="./res/ECC-CTIA-Certificate.pdf" target="_blank">EC-Council Certified Threat Intelligence Analyst - CTIA</a>__<br/>
 Achieved on: 27<sup>th</sup> February 2026<br/> 
 Valid until: 28<sup>th</sup> February 2029<br/>
@@ -76,6 +83,12 @@ Valid until: &infin;
 Achieved on: 21<sup>st</sup> October 2023<br/> 
 Valid until: &infin;
 
+- __<a href="./res/eCDFP_Certificate.pdf" target="_blank">eLearnSecurity Certified Digital Forensics Professional - eCDFP</a>__<br/>
+Achieved on: 22<sup>nd</sup> September 2022<br/> 
+Valid until: &infin;
+
+### Expired certifications
+
 - __<a href="./res/CCFA_Certificate.pdf" target="_blank">CrowdStrike Certified Falcon Administrator - CCFA</a>__<br/>
 Achieved on: 13<sup>th</sup> July 2023<br/>
 Valid until: 13<sup>th</sup> July 2026<br/>
@@ -87,15 +100,6 @@ Valid until: 2<sup>nd</sup> July 2026<br/>
 - __<a href="./res/SCCU_Certificate.pdf" target="_blank">Splunk Core Certified User</a>__<br/>
 Achieved on: 28<sup>th</sup> May 2023<br/>
 Valid until: 28<sup>th</sup> May 2026<br/>
-
-- __<a href="./res/eCDFP_Certificate.pdf" target="_blank">eLearnSecurity Certified Digital Forensics Professional - eCDFP</a>__<br/>
-Achieved on: 22<sup>nd</sup> September 2022<br/> 
-Valid until: &infin;
-
-### Expired certifications
-- __<a href="./res/CCFH_Certificate.pdf" target="_blank">CrowdStrike Certified Falcon Hunter - CCFH</a>__<br/>
-Achieved on: 30<sup>th</sup> January 2023<br/>
-Valid until: 30<sup>th</sup> January 2026<br/>
 
 ## Skills
 
@@ -216,7 +220,7 @@ Valid until: 30<sup>th</sup> January 2026<br/>
 - Android application development in __Java__
 - iOS application development with entry-level knowledge in __Objective-C__ and __Swift__
 - Development of medium-small applications for __Arduino__
-- Design of SQL databases (e.g., __MySQL__) and NoSQL ones (e.g., __MongoDB__)
+- Design of SQL and NoSQL databases
 
 #### Frameworks and tools I have worked with
 - __PwnTools__ Python library for exploit development
@@ -224,7 +228,7 @@ Valid until: 30<sup>th</sup> January 2026<br/>
 - __Apache Spark__ for distributed data mining computations
 - __PyTorch__ for neural networks design
 - __Docker__, __Kubernetes__ and __Terraform__ for automatic (micro)service architectures deployment
-- __OpenStack__ for virtual machines deployment
+- __Proxmox__ and __OpenStack__ for virtual machines deployment
 - __OpenCV__ for image and video manipulation
 
 ### Languages
