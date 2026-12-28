@@ -37,7 +37,7 @@ ___Mark__: 96 out of 100_
 ___Cyber Security Consultant__ held in Piazza San Babila 5, Milano (MI) | 10<sup>th</sup> March 2022 - now_<br/>
 _Cyber Defense - Security Intelligence & Blue Team_
 
-Currently responsible of Cyber Threat Intelligence <a href="https://www.bipcybersec.com/en/services/security-intelligence-blue-team/" target="_blank">services</a> and BIP CyberSec's CTI platform __<a href="https://www.bipcybersec.com/en/quantum-stark-platform/" target="_blank">Quantum Stark</a>__ development.
+Currently responsible of Cyber Threat Intelligence <a href="https://www.bipcybersec.com/en/services/security-intelligence-blue-team/" target="_blank">services</a> and BIP CyberSec's CTI platform <a href="https://www.bipcybersec.com/en/quantum-stark-platform/" target="_blank">Quantum Stark</a> development.
 
   | Role  | Period |
   | ------------- | ------------- |
