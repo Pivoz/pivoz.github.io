@@ -127,7 +127,7 @@ Valid until: 28<sup>th</sup> May 2026<br/>
         <!-- ROW 1 -->
         <tr>
             <td rowspan=7>Cyber Threat Intelligence</td>
-            <td>Cyberint Argos</td>
+            <td>CheckPoint (ex Cyberint) Argos</td>
         </tr>
         <tr><td>Security Scorecard</td></tr>
         <tr><td>QuoIntelligence</td></tr>
@@ -138,7 +138,7 @@ Valid until: 28<sup>th</sup> May 2026<br/>
         <!-- ROW 2 -->
         <tr>
             <td rowspan=4>Attack Surface Management</td>
-            <td>Cyberint Argos</td>
+            <td>CheckPoint (ex Cyberint) Argos</td>
         </tr>
         <tr><td>Bitsight</td></tr>
         <tr><td>CrowdStrike</td></tr>
@@ -157,13 +157,14 @@ Valid until: 28<sup>th</sup> May 2026<br/>
             <td rowspan=4>Vulnerability Management</td>
             <td>Qualys</td>
         </tr>
-        <tr><td>CrowdStrike Spotlight</td></tr>
+        <tr><td>CrowdStrike Falcon</td></tr>
         <tr><td>Tenable Nessus</td></tr>
         <tr><td>OpenVAS</td></tr>
         <!-- ROW -->
         <tr>
             <td rowspan=1>Cloud Security</td>
             <td>CrowdStrike</td>
+            <td>Bitdefender</td>
         </tr>
         <!-- ROW 5 -->
         <tr>
@@ -183,7 +184,7 @@ Valid until: 28<sup>th</sup> May 2026<br/>
         <!-- ROW 7 -->
         <tr>
             <td rowspan=2>Mobile security</td>
-            <td>CrowdStrike for Mobile</td>
+            <td>CrowdStrike Falcon for Mobile</td>
         </tr>
         <tr><td>Lookout</td></tr>
         <!-- ROW 8 -->
@@ -236,7 +237,7 @@ Valid until: 28<sup>th</sup> May 2026<br/>
 - __English B2__ level achieved at [CLA UniTN](https://www.cla.unitn.it/)
 
 ### Soft skills
-- Good __organization__ and __teamwork__ skills
+- Good __organization__, __teamwork__ and __team management__ skills
 - Good __resistance to stress__ and relative control
 - __Precision__ and __attention__ to detail
 - Desire to always __keep up to date__
